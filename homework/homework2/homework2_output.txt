@@ -1,0 +1,147 @@
+[1] "=====Problem 3====="
+[1] "---3a---"
+[1] "Model 3 Summary:"
+
+Call:
+lm(formula = gamble ~ sex + status + income + verbal, data = teengamb)
+
+Residuals:
+    Min      1Q  Median      3Q     Max 
+-51.082 -11.320  -1.451   9.452  94.252 
+
+Coefficients:
+             Estimate Std. Error t value Pr(>|t|)    
+(Intercept)  22.55565   17.19680   1.312   0.1968    
+sex         -22.11833    8.21111  -2.694   0.0101 *  
+status        0.05223    0.28111   0.186   0.8535    
+income        4.96198    1.02539   4.839 1.79e-05 ***
+verbal       -2.95949    2.17215  -1.362   0.1803    
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+Residual standard error: 22.69 on 42 degrees of freedom
+Multiple R-squared:  0.5267,	Adjusted R-squared:  0.4816 
+F-statistic: 11.69 on 4 and 42 DF,  p-value: 1.815e-06
+
+[1] "---3b---"
+[1] "Model 3 Reduced Summary:"
+
+Call:
+lm(formula = gamble ~ sex + income, data = teengamb)
+
+Residuals:
+    Min      1Q  Median      3Q     Max 
+-49.757 -11.649   0.844   8.659 100.243 
+
+Coefficients:
+            Estimate Std. Error t value Pr(>|t|)    
+(Intercept)    4.041      6.394   0.632  0.53070    
+sex          -21.634      6.809  -3.177  0.00272 ** 
+income         5.172      0.951   5.438 2.24e-06 ***
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+Residual standard error: 22.75 on 44 degrees of freedom
+Multiple R-squared:  0.5014,	Adjusted R-squared:  0.4787 
+F-statistic: 22.12 on 2 and 44 DF,  p-value: 2.243e-07
+
+[1] "---3d---"
+Max residual of Model 3: 94.25222 
+[1] "---3e---"
+Median of residuals of Model 3: -1.451392 
+Mean of residuals of Model 3: 2.645638e-16 
+[1] "---3f---"
+Correlation of residuals to predicted values of Model 3: 4.775848e-17 
+[1] "---3g---"
+Correlation of residuals of Model 3 to income: -1.988947e-17 
+[1] "=====Problem 4====="
+[1] "---4a---"
+[1] "Summary of Model 4:"
+
+Call:
+lm(formula = wage ~ educ + exper, data = uswages)
+
+Residuals:
+    Min      1Q  Median      3Q     Max 
+-1018.2  -237.9   -50.9   149.9  7228.6 
+
+Coefficients:
+             Estimate Std. Error t value Pr(>|t|)    
+(Intercept) -242.7994    50.6816  -4.791 1.78e-06 ***
+educ          51.1753     3.3419  15.313  < 2e-16 ***
+exper          9.7748     0.7506  13.023  < 2e-16 ***
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+Residual standard error: 427.9 on 1997 degrees of freedom
+Multiple R-squared:  0.1351,	Adjusted R-squared:  0.1343 
+F-statistic:   156 on 2 and 1997 DF,  p-value: < 2.2e-16
+
+[1] "---4b---"
+[1] "Summary of Model 4 Log:"
+
+Call:
+lm(formula = log(wage) ~ educ + exper, data = uswages)
+
+Residuals:
+    Min      1Q  Median      3Q     Max 
+-2.7533 -0.3495  0.1068  0.4381  3.5699 
+
+Coefficients:
+            Estimate Std. Error t value Pr(>|t|)    
+(Intercept) 4.650319   0.078354   59.35   <2e-16 ***
+educ        0.090506   0.005167   17.52   <2e-16 ***
+exper       0.018079   0.001160   15.58   <2e-16 ***
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+Residual standard error: 0.6615 on 1997 degrees of freedom
+Multiple R-squared:  0.1749,	Adjusted R-squared:  0.174 
+F-statistic: 211.6 on 2 and 1997 DF,  p-value: < 2.2e-16
+
+[1] "=====Problem 5====="
+[1] "---5a---"
+[1] "-Property 1-"
+[1] "X^T*e for Model 5 with intercept (expected near 0):"
+                     [,1]
+(Intercept) -5.773160e-15
+lcavol      -7.452350e-15
+lweight      9.064175e-15
+age          2.051692e-13
+lbph         6.097912e-15
+svi         -4.440892e-16
+lcp         -3.218863e-15
+gleason      9.792167e-14
+pgg45        2.833289e-13
+[1] "X^T*e for Model 5 without intercept (expected near 0):"
+                 [,1]
+lcavol  -2.742182e-15
+lweight -1.408555e-14
+age     -1.554312e-13
+lbph     4.647095e-15
+svi      8.881784e-16
+lcp     -1.572297e-14
+gleason -5.528911e-14
+pgg45   -9.858780e-14
+[1] "-Property 2-"
+Yhat^T*e for Model 5 with intercept (expected near 0): -1.092173e-14 
+Yhat^T*e for Model 5 without intercept (expected near 0): -7.440251e-15 
+[1] "-Property 3-"
+Sum of residuals for Model 5 with intercept -5.77316e-15 
+Sum of residuals for Model 5 without intercept 0.1998716 
+[1] "-Property 4-"
+Result with xbar plugged in for Model 5 with intercept: 2.478387 
+ybar for Model 5 with intercept: 2.478387 
+Result with xbar plugged in for Model 5 without intercept: 2.476326 
+ybar for Model 5 without intercept: 2.478387 
+[1] "-Property 5-"
+Mean of yhat with intercept: 2.478387 
+ybar with intercept: 2.478387 
+Mean of yhat without intercept: 2.476326 
+ybar without intercept: 2.478387 
+[1] "---5b---"
+SST - SSE - SSR for Model 5 with intercept (expect 0): 0 
+SST - SSE - SSR for Model 5 without intercept (expect not 0): -0.9907184 
+[1] "---5c---"
+R^2 for Model 5 with intercept: 0.6547541 
+R^2 for Model 5 without intercept: 0.6537082 
